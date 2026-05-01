@@ -13,53 +13,29 @@
 ---
 
 **Now — PM, Central Data Repository · InMobi** (Sep 2025 – present)  
-18 engineers · self-serve analytics serving **3K+ queries/day** · reconciliation time: **5 days → 12 hours** · manual interventions: **−90%**
+18 engineers · SLA **95% → 99.9%** · reconciliation pipeline: **5 days → 12 hours** · self-serve NL chatbot: **3K+ queries/day** · manual interventions: **−90%**
 
 ---
 
-### What I've Built
+### Products
 
-**AI & ML products** · RAG systems, AI co-pilots, creative-generation pipelines.  
-Prism at Pixis (NL + voice co-pilot): **40% faster** trial onboarding · **25% better** trial-to-paid conversion.
+**Central Data Repository · InMobi** *(current)*  
+Data reconciliation and self-serve analytics platform for mobile advertising at scale. Owns ingestion, transformation, and a natural-language chatbot layer used by finance and ops teams daily.
 
-**Zero-to-one platforms** · **$0 → $10M ARR in 5 months** (AdRoom Editor at Pixis).  
-Data infrastructure serving **200M+ devices**.
+**Keyword targeting platform · Pixis**  
+Real-time keyword intelligence pipeline processing **1M+ keywords/day** across **400+ enterprise accounts**. Reduced data latency from **4 hours to <15 minutes**. **99.6%** pipeline reliability.
 
-**Data & decision systems** · Month-end close: **5 days → 12 hours**. Manual reconciliation: **−90%**.
+**Prism — AI co-pilot · Pixis**  
+Natural language + voice interface over campaign analytics. Multi-turn conversation with streaming responses. **40% faster** trial onboarding · **25% better** trial-to-paid conversion.
 
-**Teams** · At Dell: grew a 13-person innovation team to **100+ people**, **$80M budget**, **$30M in savings** in 6 months.
+**AdRoom — AI creative editor · Pixis**  
+Generative AI platform for ad creative production. Reduced designer workload by **80%**. Scaled from **$0 → $10M ARR in 5 months**. Infrastructure serving **200M+ devices**.
 
----
+**AI root cause analysis · Dell Technologies**  
+Automated failure diagnosis engine across **5,000+ hardware SKUs**. Delivered **$30M in savings** in 6 months as part of a global ops innovation programme.
 
-### What I Write About
-
-**[AI for Product Managers](https://hoshank.vercel.app/series/ai-for-product-managers/)** — 8-part series  
-Understanding, evaluating, and building AI-powered products — written for PMs, not engineers.
-
-**[Product Management Foundations](https://hoshank.vercel.app/series/product-management-track/)** — 8-part series  
-Discovery, metrics, prioritisation, strategy, and working effectively with engineering.
-
-→ [All posts & field notes](https://hoshank.vercel.app/posts/)
-
----
-
-### How I Work
-
-- **Outcomes over outputs** — features are a means, not an end
-- **Engineer-trained PM** — I read code, write SQL, and sit in architecture reviews
-- **Default to writing** — specs, decision memos, and pre-mortems before every major call
-- **Customer in the room** — 15+ VoC interviews per launch, every launch
-
----
-
-### Career
-
-| | |
-|---|---|
-| **InMobi Group** | PM, Central Data Repository · Sep 2025 – present |
-| **Pixis** | Sr. PM R&D → Sr. PM AI Co-pilot → Technical PM Platform · May 2022 – 2025 |
-| **Dell Technologies** | Product Lead → SE2 → SE1 · Jun 2017 – Mar 2022 |
-| **Education** | Exec MBA Finance, Liverpool JMU · AGMP, IMT (8.86/10) · B.Tech CS, Shiv Nadar (full scholarship) |
+**Subscription billing & entitlement · Dell Technologies**  
+Billing and licence entitlement system across NA/EMEA/APAC. Reduced manual reconciliation by **85%**.
 
 ---
 
@@ -74,3 +50,22 @@ Discovery, metrics, prioritisation, strategy, and working effectively with engin
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Mixpanel](https://img.shields.io/badge/Mixpanel-7856FF?style=flat-square&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logoColor=white)
+
+---
+
+### Writing
+
+[AI for Product Managers](https://hoshank.vercel.app/series/ai-for-product-managers/) — 8-part series on building AI products  
+[Product Management Foundations](https://hoshank.vercel.app/series/product-management-track/) — 8-part series on PM craft  
+[All posts & field notes →](https://hoshank.vercel.app/posts/)
+
+---
+
+### Career
+
+| | |
+|---|---|
+| **InMobi Group** | PM, Central Data Repository · 2025 – present |
+| **Pixis** | Sr. PM R&D → AI Co-pilot → Platform · 2022 – 2025 |
+| **Dell Technologies** | Product Lead → SE2 → SE1 · 2017 – 2022 |
+| **Education** | Exec MBA, Liverpool JMU · AGMP, IMT · B.Tech CS, Shiv Nadar (full scholarship) |
