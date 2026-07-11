@@ -59,6 +59,10 @@ Billing and licence entitlement system across NA/EMEA/APAC. Reduced manual recon
 [Product Management Foundations](https://hoshank.vercel.app/series/product-management-track/) — 8-part series on PM craft  
 [All posts & field notes →](https://hoshank.vercel.app/posts/)
 
+### Latest Posts
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
 ---
 
 ### Career
