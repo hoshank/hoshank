@@ -1,0 +1,23 @@
+name: Latest Blog Posts Workflow
+
+on:
+  schedule:
+    # Runs everyday at midnight
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-with-blog:
+    name: Update this repo's README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Pull in RSS posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://hoshank.vercel.app/rss.xml,https://hoshank.vercel.app/feed.xml"
+          max_post_count: 5
