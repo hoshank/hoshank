@@ -1,0 +1,26 @@
+name: Latest Posts
+
+on:
+  schedule:
+    # Daily at 05:30 UTC (11:00 IST)
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Update README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pull RSS feed into README
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://hoshank.vercel.app/rss.xml"
+          max_post_count: 5
+          template: "- [$title]($url) — $date$newline"
+          date_format: "mmm d, yyyy"
+          commit_message: "chore: refresh latest posts"

@@ -1,71 +1,26 @@
 <div align="center">
 
-## Hoshank Ailani
+![Hoshank Ailani — Senior Product Manager, technical & SaaS platforms](assets/hero-terminal.svg)
 
-**Senior Product Manager** · AI products · Data platforms · AdTech · 8+ years
-
-[![Portfolio](https://img.shields.io/badge/hoshank.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)]([https://hoshank.vercel.app](https://hoshank.vercel.app/?utm_source=github&utm_medium=profile&utm_campaign=github))&nbsp;
-[![Ask my site](https://img.shields.io/badge/Ask_my_site_anything-6366f1?style=flat-square&logoColor=white)](https://hoshank.vercel.app/chat/?utm_source=github&utm_medium=profile&utm_campaign=github)&nbsp;
-[![Resume](https://img.shields.io/badge/Resume-1f2937?style=flat-square&logoColor=white)](https://hoshank.vercel.app/resume/?utm_source=github&utm_medium=profile&utm_campaign=github)
+[![Portfolio](https://img.shields.io/badge/hoshank.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://hoshank.vercel.app/?utm_source=github&utm_medium=profile&utm_campaign=github)&nbsp;[![Ask my site](https://img.shields.io/badge/Ask_my_site_anything-6366f1?style=flat-square&logoColor=white)](https://hoshank.vercel.app/chat/?utm_source=github&utm_medium=profile&utm_campaign=github)&nbsp;[![Resume](https://img.shields.io/badge/Resume-1f2937?style=flat-square&logoColor=white)](https://hoshank.vercel.app/resume/?utm_source=github&utm_medium=profile&utm_campaign=github)
 
 </div>
 
----
+**Stack** — most of my work is in private repos, so this is inventory, not commit history.  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![RAG & evals](https://img.shields.io/badge/RAG_&_evals-4f46e5?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-6366f1?style=flat-square) ![Mixpanel](https://img.shields.io/badge/Mixpanel-7856FF?style=flat-square&logo=mixpanel&logoColor=white) ![Amplitude](https://img.shields.io/badge/Amplitude-1E61F0?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) ![Looker](https://img.shields.io/badge/Looker-4285F4?style=flat-square&logo=looker&logoColor=white) ![PostHog](https://img.shields.io/badge/PostHog-F54E00?style=flat-square&logo=posthog&logoColor=white) ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![AppsFlyer](https://img.shields.io/badge/AppsFlyer-00D6A1?style=flat-square) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white) ![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=flat-square&logo=linear&logoColor=white) ![Asana](https://img.shields.io/badge/Asana-F06A6A?style=flat-square&logo=asana&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Miro](https://img.shields.io/badge/Miro-FFD02F?style=flat-square&logo=miro&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white) ![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square) ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square)
 
-**Now — PM, Central Data Repository · InMobi** (Sep 2025 – present)  
-18 engineers · SLA **95% → 99.9%** · reconciliation pipeline: **5 days → 12 hours** · self-serve NL chatbot: **3K+ queries/day** · manual interventions: **−90%**
+**Writing** — [AI for Product Managers](https://hoshank.vercel.app/series/ai-for-product-managers/?utm_source=github&utm_medium=profile&utm_campaign=github) · [Product Management Foundations](https://hoshank.vercel.app/series/product-management-track/?utm_source=github&utm_medium=profile&utm_campaign=github) · [all posts →](https://hoshank.vercel.app/posts/?utm_source=github&utm_medium=profile&utm_campaign=github)
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
----
+<details>
+<summary><b>Career &amp; education</b></summary>
 
-### Products
+&nbsp;
 
-**Central Data Repository · InMobi** *(current)*  
-Data reconciliation and self-serve analytics platform for mobile advertising at scale. Owns ingestion, transformation, and a natural-language chatbot layer used by finance and ops teams daily.
+**InMobi Group** — PM, Central Data Repository · 2025 – present  
+**Pixis** — Sr. PM R&D → AI Co-pilot → Platform · 2022 – 2025  
+**Dell Technologies** — Product Lead → SE2 → SE1 · 2017 – 2022  
+**Education** — Exec MBA, Liverpool JMU · AGMP, IMT · B.Tech CS, Shiv Nadar (full scholarship)
 
-**Keyword targeting platform · Pixis**  
-Real-time keyword intelligence pipeline processing **1M+ keywords/day** across **400+ enterprise accounts**. Reduced data latency from **4 hours to <15 minutes**. **99.6%** pipeline reliability.
-
-**Prism — AI co-pilot · Pixis**  
-Natural language + voice interface over campaign analytics. Multi-turn conversation with streaming responses. **40% faster** trial onboarding · **25% better** trial-to-paid conversion.
-
-**AdRoom — AI creative editor · Pixis**  
-Generative AI platform for ad creative production. Reduced designer workload by **80%**. Scaled from **$0 → $10M ARR in 5 months**. Infrastructure serving **200M+ devices**.
-
-**AI root cause analysis · Dell Technologies**  
-Automated failure diagnosis engine across **5,000+ hardware SKUs**. Delivered **$30M in savings** in 6 months as part of a global ops innovation programme.
-
-**Subscription billing & entitlement · Dell Technologies**  
-Billing and licence entitlement system across NA/EMEA/APAC. Reduced manual reconciliation by **85%**.
-
----
-
-### Tech
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Mixpanel](https://img.shields.io/badge/Mixpanel-7856FF?style=flat-square&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logoColor=white)
-
----
-
-### Writing
-
-[AI for Product Managers](https://hoshank.vercel.app/series/ai-for-product-managers/) — 8-part series on building AI products  
-[Product Management Foundations](https://hoshank.vercel.app/series/product-management-track/) — 8-part series on PM craft  
-[All posts & field notes →](https://hoshank.vercel.app/posts/)
-
----
-
-### Career
-
-| | |
-|---|---|
-| **InMobi Group** | PM, Central Data Repository · 2025 – present |
-| **Pixis** | Sr. PM R&D → AI Co-pilot → Platform · 2022 – 2025 |
-| **Dell Technologies** | Product Lead → SE2 → SE1 · 2017 – 2022 |
-| **Education** | Exec MBA, Liverpool JMU · AGMP, IMT · B.Tech CS, Shiv Nadar (full scholarship) |
+</details>
