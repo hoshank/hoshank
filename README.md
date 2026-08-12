@@ -4,9 +4,9 @@
 
 **Senior Product Manager** · AI products · Data platforms · AdTech · 8+ years
 
-[![Portfolio](https://img.shields.io/badge/hoshank.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://hoshank.vercel.app)&nbsp;
-[![Ask my site](https://img.shields.io/badge/Ask_my_site_anything-6366f1?style=flat-square&logoColor=white)](https://hoshank.vercel.app/chat/)&nbsp;
-[![Resume](https://img.shields.io/badge/Resume-1f2937?style=flat-square&logoColor=white)](https://hoshank.vercel.app/resume/)
+[![Portfolio](https://img.shields.io/badge/hoshank.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)]([https://hoshank.vercel.app](https://hoshank.vercel.app/?utm_source=github&utm_medium=profile&utm_campaign=github))&nbsp;
+[![Ask my site](https://img.shields.io/badge/Ask_my_site_anything-6366f1?style=flat-square&logoColor=white)](https://hoshank.vercel.app/chat/?utm_source=github&utm_medium=profile&utm_campaign=github)&nbsp;
+[![Resume](https://img.shields.io/badge/Resume-1f2937?style=flat-square&logoColor=white)](https://hoshank.vercel.app/resume/?utm_source=github&utm_medium=profile&utm_campaign=github)
 
 </div>
 
